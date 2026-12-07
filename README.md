@@ -12,36 +12,80 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
   
 ## PROCEDURE
+1. I opened Autodesk Fusion 360 and started a new design file. 
+Then I selected the Front view (XY plane) and clicked Create 
+Sketch to get into the sketching workspace.
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+3. I drew two horizontal reference lines starting from the centre 
+point, one 47 mm to the left and the other 47 mm to the right. 
+These fixed the key positions for the rest of the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+5. In the middle of the sketch, I used the Center Diameter Circle 
+tool to draw two circles sharing the same centre. With the Sketch 
+Dimension tool, I set them to Ø40 mm and Ø66 mm. 
+ <img width="442" height="516" alt="image" src="https://github.com/user-attachments/assets/15699a2d-d439-4533-aa70-eb1472fee7b1" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+6. Next, I drew a small circle of 6 mm radius near the central 
+feature. Using the Circular Pattern command, I repeated it six 
+times at equal spacing around the centre.
 
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
+8. I then used the Trim tool to cut away the parts of the patterned 
+circles that weren’t needed, which left the central profile. I 
+checked that the remaining arcs were in the right place and 
+properly joined.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+10. Following the reference drawing, I added the circles at the top, 
+bottom, and left. I placed each one using the horizontal and 
+vertical reference lines drawn earlier.
 
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
+12. After that, I drew a Ø128 mm circle and made it tangent to both 
+the top circle and the middle circular region. I trimmed away its 
+extra portion so only the required arc remained.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+14. Between the middle region and the left-side feature, I drew a 
+Ø40 mm circle, made it tangent to both, and trimmed it to get the 
+connecting curve.
 
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
+16. In the same way, I drew the Ø20 mm and Ø40 mm circles 
+between the left-side and bottom features. I positioned them with 
+tangent relationships and the correct dimensions.
 
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
+18. I went through the sketch again with the Trim command and 
+removed every extra arc and circle that wasn’t part of the outer 
+profile. The remaining curves now run smoothly from one feature 
+to the next.
+<img width="368" height="437" alt="image" src="https://github.com/user-attachments/assets/a5018df8-ddd4-4158-bcfb-963e5b53ff1e" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
+20. I examined the left-side geometry closely and applied the 
+constraints it needed, including tangent, coincident, horizontal, 
+and vertical. This kept the shape and the relative positions of the 
+features fixed.
 
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+22. Once the left side was complete, I selected it and used the 
+Mirror command, with the central vertical line as the axis. This 
+produced an identical right side.
+
+24. After mirroring, I trimmed any overlapping or leftover portions. 
+I then compared the circles, arcs, and connecting curves with the 
+reference drawing to confirm that the dimensions and shape 
+matched.
+
+26. Finally, I checked the whole sketch once more for correct 
+dimensions, curves, circular features, and constraints. When 
+everything matched the reference, I clicked Finish Sketch and 
+saved the design under the required file name.
+<img width="652" height="465" alt="image" src="https://github.com/user-attachments/assets/0b7b9175-0808-43cc-9514-078f8f38deb5" />
+
+28. To finish, I switched to the drawing mode and plotted the 
+sketch in ISO standard. 
 
 
-## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+## SKETCHES
+<img width="797" height="563" alt="image" src="https://github.com/user-attachments/assets/cf990e10-c96e-49f6-9799-b4539cba3b87" />
+
 
 ## OUTPUT
+<img width="780" height="532" alt="image" src="https://github.com/user-attachments/assets/82fcd938-c2e8-46ef-8aa7-b2f6d9f2d568" />
 
 
 ## RESULT
