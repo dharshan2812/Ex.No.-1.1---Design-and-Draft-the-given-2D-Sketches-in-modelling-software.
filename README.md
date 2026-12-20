@@ -85,7 +85,8 @@ sketch in ISO standard.
 
 
 ## OUTPUT
-<img width="780" height="532" alt="image" src="https://github.com/user-attachments/assets/82fcd938-c2e8-46ef-8aa7-b2f6d9f2d568" />
+<img width="1077" height="761" alt="image" src="https://github.com/user-attachments/assets/1ca8a1de-28ce-4eb4-b7e6-720e8dfbea7f" />
+
 
 
 ## RESULT
